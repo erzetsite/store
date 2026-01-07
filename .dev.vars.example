@@ -1,0 +1,4 @@
+GOOGLE_SHEET_ID="your_sheet_id_here"
+GOOGLE_SERVICE_ACCOUNT_EMAIL="your_service_account_email@project.iam.gserviceaccount.com"
+GOOGLE_PRIVATE_KEY="-----BEGIN PRIVATE KEY-----
+MIIEvgIBADANBgkqhkiG9w0BAQEFAASCBKgwggSkAgEAAoIBAQ...\n-----END PRIVATE KEY-----"
